@@ -1,6 +1,6 @@
 #!/usr/bin/env bun
 /**
- * Basic example of using @a24z/markdown-search
+ * Basic example of using @principal-ai/markdown-search
  *
  * Run with: bun run examples/basic-search.ts
  */

@@ -2,14 +2,14 @@
  * DocumentIndexer - Converts parsed markdown documents into searchable documents
  */
 
-// Import from @a24z/markdown-utils package
-import { parseMarkdownIntoPresentation, CHUNK_TYPES } from '@a24z/markdown-utils';
+// Import from @principal-ade/markdown-utils package
+import { parseMarkdownIntoPresentation, CHUNK_TYPES } from '@principal-ade/markdown-utils';
 
 import { type IndexingOptions } from './adapters/types';
 import { type MarkdownFile } from './MarkdownFileProvider';
 import { SearchableDocument, DocumentMetadata, DocumentType } from './types';
 
-// Define our own document structure since @a24z/markdown-utils uses presentations
+// Define our own document structure since @principal-ade/markdown-utils uses presentations
 interface MarkdownDocument {
   content: string;
   title?: string;
@@ -214,7 +214,7 @@ export class DocumentIndexer {
     let language: string | undefined;
     let diagramType: string | undefined;
 
-    // Handle chunk types from @a24z/markdown-utils
+    // Handle chunk types from @principal-ade/markdown-utils
     switch (block.type) {
       case CHUNK_TYPES.MERMAID:
       case 'mermaid_chunk':

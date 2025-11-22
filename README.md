@@ -1,4 +1,4 @@
-# @a24z/markdown-search
+# @principal-ai/markdown-search
 
 High-performance full-text search for markdown documents using FlexSearch and Bun.
 
@@ -15,19 +15,19 @@ High-performance full-text search for markdown documents using FlexSearch and Bu
 ## Installation
 
 ```bash
-bun add @a24z/markdown-search
+bun add @principal-ai/markdown-search
 ```
 
 Or with npm:
 
 ```bash
-npm install @a24z/markdown-search
+npm install @principal-ai/markdown-search
 ```
 
 ## Quick Start
 
 ```typescript
-import { createSearchEngine } from '@a24z/markdown-search';
+import { createSearchEngine } from '@principal-ai/markdown-search';
 
 // Create a search engine instance
 const searchEngine = createSearchEngine({
@@ -60,7 +60,7 @@ import {
   NodeFileSystemAdapter, 
   NodeStorageAdapter,
   SearchEngineFactory 
-} from '@a24z/markdown-search';
+} from '@principal-ai/markdown-search';
 
 const searchEngine = new SearchEngine({
   fileSystem: new NodeFileSystemAdapter('./docs'),
@@ -179,7 +179,7 @@ The package maintains compatibility with VS Code extensions through included VS 
 import { 
   VSCodeFileSystemAdapter, 
   VSCodeStorageAdapter 
-} from '@a24z/markdown-search/adapters';
+} from '@principal-ai/markdown-search/adapters';
 ```
 
 ### Custom Adapters

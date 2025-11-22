@@ -1,6 +1,6 @@
 {
-  "name": "@a24z/markdown-search",
-  "version": "2.0.6",
+  "name": "@principal-ai/markdown-search",
+  "version": "2.0.7",
   "description": "High-performance full-text search for markdown documents",
   "main": "./dist/cjs/index.js",
   "module": "./dist/esm/index.js",
@@ -49,7 +49,7 @@
   "author": "A24Z Team",
   "license": "MIT",
   "dependencies": {
-    "@a24z/markdown-utils": "latest",
+    "@principal-ade/markdown-utils": "0.1.3",
     "@types/flexsearch": "^0.7.6",
     "flexsearch": "^0.8.205"
   },
@@ -69,6 +69,6 @@
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/a24z-ai/markdown-search.git"
+    "url": "https://github.com/principal-ai/markdown-search.git"
   }
 }
